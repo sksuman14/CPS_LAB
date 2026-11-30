@@ -12,9 +12,9 @@ import { useEffect, useRef, useState } from "react";
 // Shared data
 const stats = [
   { icon: "science", count: 34, label: "Established CPS Labs", suffix: "" },
-  { icon: "school", count: 26, label: "CPS Lab Trainings", suffix: "+" },
-  { icon: "groups", count: 470, label: "Faculty Trained", suffix: "+" },
-  { icon: "psychology", count: 1220, label: "Students Trained", suffix: "+" },
+  { icon: "school", count: 29, label: "CPS Lab Trainings", suffix: "+" },
+  { icon: "groups", count: 520, label: "Faculty Trained", suffix: "+" },
+  { icon: "psychology", count: 1350, label: "Students Trained", suffix: "+" },
 ];
 
 const BASE_URL = "https://cpslabhub-assets.s3.ap-south-1.amazonaws.com";
@@ -269,6 +269,30 @@ const workshops = [
     image: "/images/AmityTraining.jpeg",
     location: "Amity University Mohali",
     date: "Sep 2026",
+    participants: "Students & Faculty",
+  },
+  {
+    title: "Cyber-Physical Systems (CPS) Training at IILM University, Greater Noida",
+    description: "Hands-on training session on Cyber-Physical Systems, smart sensor testbeds, and IoT edge computing conducted for students and faculty at IILM University, Greater Noida under the IIT Ropar CPS Lab initiative.",
+    image: "/images/IILM_Training.jpeg",
+    location: "IILM University, Greater Noida",
+    date: "Oct 2026",
+    participants: "Students & Faculty",
+  },
+  {
+    title: "Cyber-Physical Systems (CPS) Training at Dr. K.N. Modi University, Ghaziabad",
+    description: "A 3-day hands-on Training of Trainers (ToT) and student workshop on Cyber-Physical Systems, microcontroller architectures, and IoT sensor networks at Dr. K.N. Modi University, Ghaziabad.",
+    image: "/images/KN_Modi_Training.jpeg",
+    location: "Dr. K.N. Modi University, Ghaziabad",
+    date: "Oct 2026",
+    participants: "Faculty & Students",
+  },
+  {
+    title: "Cyber-Physical Systems (CPS) Training at VVCE, Mysuru",
+    description: "An intensive, hands-on Cyber-Physical Systems (CPS) training program at Vidyavardhaka College of Engineering (VVCE), Mysuru, equipping engineering students and faculty with practical IoT and embedded prototyping skills.",
+    image: "/images/VVCE_Mysuru_Training.jpeg",
+    location: "VVCE, Mysuru",
+    date: "Nov 2026",
     participants: "Students & Faculty",
   },
 ];

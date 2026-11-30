@@ -22,15 +22,6 @@ export default function GalleryPage() {
     
     let location = name.replace(/_/g, " ").trim();
     
-    // Custom name overrides
-    if (location.toLowerCase().includes('shivalik')) {
-      location = "Shivalik University Dehradun";
-    } else if (location.toLowerCase().includes('shoolini')) {
-      location = "Shoolini University";
-    } else if (location.toLowerCase().includes('amity')) {
-      location = "Amity University Mohali";
-    }
-    
     // Add space between lowercase and uppercase (e.g. ChandigarhUniversity -> Chandigarh University)
     location = location.replace(/([a-z])([A-Z])/g, '$1 $2');
     
@@ -57,9 +48,30 @@ export default function GalleryPage() {
     // Clean up any double spaces resulting from the above
     location = location.replace(/\s+/g, ' ').trim();
     
+    // Custom name overrides
+    if (location.toLowerCase().includes('shivalik')) {
+      location = "Shivalik University Dehradun";
+    } else if (location.toLowerCase().includes('shoolini')) {
+      location = "Shoolini University";
+    } else if (location.toLowerCase().includes('amity')) {
+      location = "Amity University Mohali";
+    } else if (location.toLowerCase().includes('iilm')) {
+      location = "IILM University, Greater Noida";
+    } else if (location.toLowerCase().includes('modi')) {
+      location = "Dr. K.N. Modi University, Ghaziabad";
+    } else if (location.toLowerCase().includes('vvce')) {
+      location = "VVCE, Mysuru";
+    }
+    
     let description = undefined;
     if (location.toLowerCase().includes('iti ropar')) {
       description = "Demonstrating the CPS Lab setup to the Honorable MLA at ITI Ropar.";
+    } else if (location.toLowerCase().includes('iilm')) {
+      description = "Faculty and students engaging with deep-tech IoT modules, sensor interfacing, and CPS testbeds at IILM University, Greater Noida.";
+    } else if (location.toLowerCase().includes('modi')) {
+      description = "Interactive training, lab demonstration, and faculty ToT sessions at Dr. K.N. Modi University, Ghaziabad.";
+    } else if (location.toLowerCase().includes('vvce')) {
+      description = "Cyber-Physical Systems training and hands-on laboratory sessions at Vidyavardhaka College of Engineering (VVCE), Mysuru.";
     }
     
     return {
