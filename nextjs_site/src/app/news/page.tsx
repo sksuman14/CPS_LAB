@@ -29,7 +29,10 @@ export default function NewsPage() {
       title = "Acropolis Institute of Technology and Research, Indore";
       description = "Inauguration of the first Cyber-Physical Systems Lab at Acropolis Institute of Technology and Research, Indore";
     } 
-    
+    else if (file.toLowerCase().includes('mysore') || file.toLowerCase().includes('mysuru')) {
+      title = "Vidyavardhaka College of Engineering (VVCE), Mysuru";
+      description = "Media coverage highlighting the establishment of IIT Ropar's 35th AWaDH Cyber-Physical Systems (CPS) Lab (first in Karnataka) and Train the Trainer / Student Training programmes at Vidyavardhaka College of Engineering (VVCE), Mysuru.";
+    }
     else if (file.toLowerCase().includes('news2') || file.match(/news([2-9]|[1-9]\d+)\./i)) {
       title = "Ambala College of Engineering and Applied Research";
       description = "Media coverage highlighting the inauguration of the 19th Cyber-Physical Systems (CPS) Lab at Ambala College of Engineering and Applied Research.";
